@@ -1,0 +1,25 @@
+name: drag_sim
+description: Audited RK4 longitudinal drag & acceleration physics simulation package for Flutter/Dart with 52 vehicles, 49 engines, 16 transmissions, and 4 tire compounds.
+version: 1.0.0
+homepage: https://github.com/Polygen/drag-sim
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/data/vehicles.json
+    - assets/data/engines.json
+    - assets/data/transmissions.json
+    - assets/data/tire_compounds.json
+    - assets/data/modifications.json

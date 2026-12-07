@@ -1,0 +1,369 @@
+[
+  {
+    "transmission_code": "BVM6 Peugeot 6-speed Manual",
+    "origin_car": "Peugeot 208 GTI / 308",
+    "type": "Manuel",
+    "gear_count": 6,
+    "gear_ratios": [
+      3.54,
+      1.92,
+      1.32,
+      0.97,
+      0.76,
+      0.65
+    ],
+    "final_drive_ratio": 4.17,
+    "max_torque_capacity_nm": 450,
+    "shift_time_ms": 200,
+    "weight_kg": 50,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "1.6 THP (EP6DTS)",
+      "1.6 THP (EP6CDTX)"
+    ],
+    "notes": "PSA Grubu BVM6 Şanzımanı."
+  },
+  {
+    "transmission_code": "5-speed Manual",
+    "origin_car": "Peugeot 207 RC",
+    "type": "Manuel",
+    "gear_count": 5,
+    "gear_ratios": [
+      3.13,
+      1.88,
+      1.33,
+      1,
+      0.81
+    ],
+    "final_drive_ratio": 3.56,
+    "max_torque_capacity_nm": 360,
+    "shift_time_ms": 200,
+    "weight_kg": 65,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "1.6 THP (EP6DTS)"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "6-speed Manual",
+    "origin_car": "Peugeot RCZ",
+    "type": "Manuel",
+    "gear_count": 6,
+    "gear_ratios": [
+      4.11,
+      2.31,
+      1.54,
+      1.18,
+      1,
+      0.85
+    ],
+    "final_drive_ratio": 3.3,
+    "max_torque_capacity_nm": 412.5,
+    "shift_time_ms": 200,
+    "weight_kg": 65,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "1.6 THP (EP6CDTX)"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "Getrag M-DCT",
+    "origin_car": "BMW M3 E92",
+    "type": "DCT/Auto",
+    "gear_count": 7,
+    "gear_ratios": [
+      4.78,
+      3.05,
+      2.15,
+      1.68,
+      1.39,
+      1.2,
+      1
+    ],
+    "final_drive_ratio": 3.15,
+    "max_torque_capacity_nm": 800,
+    "shift_time_ms": 60,
+    "weight_kg": 85,
+    "efficiency_pct": 90,
+    "compatible_engine_codes": [
+      "S65B40"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "ZF 8HP",
+    "origin_car": "BMW 335i F30",
+    "type": "DCT/Auto",
+    "gear_count": 8,
+    "gear_ratios": [
+      4.71,
+      3.14,
+      2.1,
+      1.67,
+      1.29,
+      1,
+      0.84,
+      0.67
+    ],
+    "final_drive_ratio": 3.08,
+    "max_torque_capacity_nm": 800,
+    "shift_time_ms": 80,
+    "weight_kg": 85,
+    "efficiency_pct": 90,
+    "compatible_engine_codes": [
+      "N55B30"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "7-speed SMG",
+    "origin_car": "BMW M5 E60",
+    "type": "Manuel (Robotize)",
+    "gear_count": 7,
+    "gear_ratios": [
+      3.98,
+      2.65,
+      1.8,
+      1.39,
+      1.16,
+      1,
+      0.83
+    ],
+    "final_drive_ratio": 3.62,
+    "max_torque_capacity_nm": 780,
+    "shift_time_ms": 150,
+    "weight_kg": 65,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "S85B50"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "VW DQ250",
+    "origin_car": "VW Golf Mk5 GTI",
+    "type": "DCT/Auto",
+    "gear_count": 6,
+    "gear_ratios": [
+      3.46,
+      2.05,
+      1.3,
+      0.9,
+      0.673,
+      0.562
+    ],
+    "final_drive_ratio": 4.11,
+    "max_torque_capacity_nm": 420,
+    "shift_time_ms": 60,
+    "weight_kg": 65,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "EA113 2.0 TFSI"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "Getrag TC-SST",
+    "origin_car": "Mitsubishi Lancer Evo X",
+    "type": "DCT/Auto",
+    "gear_count": 6,
+    "gear_ratios": [
+      3.65,
+      2.36,
+      1.75,
+      1.32,
+      0.727,
+      0.559
+    ],
+    "final_drive_ratio": 4.06,
+    "max_torque_capacity_nm": 732,
+    "shift_time_ms": 60,
+    "weight_kg": 85,
+    "efficiency_pct": 90,
+    "compatible_engine_codes": [
+      "4B11T"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "Audi DQ500",
+    "origin_car": "Audi RS3 8V",
+    "type": "DCT/Auto",
+    "gear_count": 7,
+    "gear_ratios": [
+      3.56,
+      1.833,
+      1.215,
+      1.02,
+      0.78,
+      0.473,
+      0.415
+    ],
+    "final_drive_ratio": 4.73,
+    "max_torque_capacity_nm": 720,
+    "shift_time_ms": 60,
+    "weight_kg": 65,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "2.5 TFSI DAZA"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "6-speed R-Tronic",
+    "origin_car": "Audi R8 Gen1",
+    "type": "Manuel (Robotize)",
+    "gear_count": 6,
+    "gear_ratios": [
+      3.18,
+      2.26,
+      1.69,
+      1.31,
+      1.05,
+      0.88
+    ],
+    "final_drive_ratio": 4.23,
+    "max_torque_capacity_nm": 645,
+    "shift_time_ms": 150,
+    "weight_kg": 65,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "4.2 FSI V8"
+    ],
+    "notes": "Orijinal üretici şanzımanı."
+  },
+  {
+    "transmission_code": "Hyundai CVT",
+    "origin_car": "Hyundai Accent Blue",
+    "type": "Otomatik (CVT)",
+    "gear_count": 6,
+    "gear_ratios": [
+      2.68,
+      1.8,
+      1.3,
+      1,
+      0.75,
+      0.6
+    ],
+    "final_drive_ratio": 4,
+    "max_torque_capacity_nm": 250,
+    "shift_time_ms": 150,
+    "weight_kg": 80,
+    "efficiency_pct": 88,
+    "compatible_engine_codes": [
+      "1.4 Kappa MPI"
+    ]
+  },
+  {
+    "transmission_code": "Toyota MMT (Yarı Otomatik)",
+    "origin_car": "Toyota Yaris",
+    "type": "Manuel (Robotize)",
+    "gear_count": 6,
+    "gear_ratios": [
+      3.538,
+      1.913,
+      1.31,
+      0.971,
+      0.818,
+      0.7
+    ],
+    "final_drive_ratio": 4.1,
+    "max_torque_capacity_nm": 200,
+    "shift_time_ms": 750,
+    "weight_kg": 65,
+    "efficiency_pct": 94,
+    "compatible_engine_codes": [
+      "1.33 Dual VVT-i (1NR-FE)"
+    ]
+  },
+  {
+    "transmission_code": "Toyota 6-speed Manual",
+    "origin_car": "Toyota Yaris D-4D",
+    "type": "Manuel",
+    "gear_count": 6,
+    "gear_ratios": [
+      3.538,
+      1.913,
+      1.31,
+      0.971,
+      0.818,
+      0.7
+    ],
+    "final_drive_ratio": 3.5,
+    "max_torque_capacity_nm": 350,
+    "shift_time_ms": 200,
+    "weight_kg": 55,
+    "efficiency_pct": 95,
+    "compatible_engine_codes": [
+      "1.4 D-4D (1ND-TV)"
+    ]
+  },
+  {
+    "transmission_code": "GM 6T45 (6AT)",
+    "origin_car": "Opel Astra K",
+    "type": "Otomatik (Tork Konvertör)",
+    "gear_count": 6,
+    "gear_ratios": [
+      4.584,
+      2.964,
+      1.912,
+      1.446,
+      1,
+      0.746
+    ],
+    "final_drive_ratio": 3.5,
+    "max_torque_capacity_nm": 450,
+    "shift_time_ms": 250,
+    "weight_kg": 90,
+    "efficiency_pct": 85,
+    "compatible_engine_codes": [
+      "1.6 CDTI (B16DTH)"
+    ]
+  },
+  {
+    "transmission_code": "6-speed Manual (02M)",
+    "type": "Manual",
+    "gear_count": 6,
+    "gear_ratios": {
+      "1": 3.769,
+      "2": 2.087,
+      "3": 1.32,
+      "4": 0.911,
+      "5": 0.902,
+      "6": 0.756
+    },
+    "final_drive_ratio": 3.238,
+    "shift_time_ms_estimated": 250,
+    "weight_kg": 50,
+    "efficiency_pct": 90,
+    "supported_drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "notes": "Güçlü dizel motorlar için özel oranlar (Uzun vitesler)."
+  },
+  {
+    "transmission_code": "6-speed DSG (DQ250)",
+    "type": "Dual Clutch (DCT)",
+    "gear_count": 6,
+    "gear_ratios": {
+      "1": 3.46,
+      "2": 2.05,
+      "3": 1.3,
+      "4": 0.9,
+      "5": 0.91,
+      "6": 0.75
+    },
+    "final_drive_ratio": 4.11,
+    "shift_time_ms_estimated": 80,
+    "weight_kg": 90,
+    "efficiency_pct": 88,
+    "supported_drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "notes": "Polo GTI ve Golf GTI standart çift kavrama şanzımanı."
+  }
+]
